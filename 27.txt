@@ -1,0 +1,2 @@
+Type;OrderId;Quantity;ProductionGroupName;Length;Width;Height;CorrugateQuality;DesignId
+Order;024213019-0103;1;PG1;1372;214;121;1;4100000
